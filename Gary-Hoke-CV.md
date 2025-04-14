@@ -1,12 +1,12 @@
-Gary Hoke, MBA, PMP®
+**Gary Hoke, MBA, PMP®**
 
-Raleigh, NC 27614	
+Raleigh, NC 27614
 
-Objective
+**Objective**
 
 IT executive management position that will leverage my leadership, management and technical skills to deliver innovative enterprise solutions using emerging technologies that provide transformative value to the organization, its’ partners and customers.
 
-Summary of Qualifications
+**Summary of Qualifications**
 
 Innovative, results-oriented IT Executive with 30 years of leadership, management and technical experience. Proven expertise in leading global cross-functional teams within dynamic, fast paced organizations. Excellent interpersonal and communications skills. Specific areas of competency and accomplishment include:
 
@@ -16,7 +16,7 @@ Enterprise Architecture | Cloud Computing | IT Service Management
 
 IT Vendor Management | Regulatory Compliance | Financial Management (P&L)
 
-Professional Experience
+**Professional Experience**
 
 Duke University School of Medicine, Durham, NC	2022-Present Director, Research Technology Solutions
 
@@ -131,7 +131,7 @@ Director, Enterprise Applications & IT Governance Services
 
 • Responsible for contract, SOW and SLA management of third-party vendors.
 
-Education
+**Education**
 
 North Carolina State University, Raleigh, NC
 
@@ -149,7 +149,7 @@ Bachelor of Science in Computer Engineering	1996
 
 Minor in Economics
 
-Certifications
+**Certifications**
 
 • Project Management Professional (PMP), License #443414
 
@@ -171,7 +171,7 @@ Professional Development
 
 • Center for Leadership Studies® Situational Leadership Training
 
-Honors and Awards
+**Honors and Awards**
 
 • DHVI Core Values Star Pin Recognition Recipient (2019)
 
@@ -179,7 +179,7 @@ Honors and Awards
 
 • Competent Toastmasters (CTM) Award, Toastmasters International
 
-Professional Affiliations
+**Professional Affiliations**
 
 • Member, Project Management Institute (PMI), North Carolina Chapter
 
