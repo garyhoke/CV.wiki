@@ -6,6 +6,7 @@ Raleigh, NC 27614
 
 IT executive management position that will leverage my leadership, management and technical skills to deliver innovative enterprise solutions using emerging technologies that provide transformative value to the organization, its’ partners and customers.
 
+
 **Summary of Qualifications**
 
 Innovative, results-oriented IT Executive with 30 years of leadership, management and technical experience. Proven expertise in leading global cross-functional teams within dynamic, fast paced organizations. Excellent interpersonal and communications skills. Specific areas of competency and accomplishment include:
@@ -15,6 +16,7 @@ Strategic Planning | Team Leadership | IT Program Management
 Enterprise Architecture | Cloud Computing | IT Service Management
 
 IT Vendor Management | Regulatory Compliance | Financial Management (P&L)
+
 
 **Professional Experience**
 
@@ -131,6 +133,7 @@ Director, Enterprise Applications & IT Governance Services
 
 • Responsible for contract, SOW and SLA management of third-party vendors.
 
+
 **Education**
 
 North Carolina State University, Raleigh, NC
@@ -149,6 +152,7 @@ Bachelor of Science in Computer Engineering	1996
 
 Minor in Economics
 
+
 **Certifications**
 
 • Project Management Professional (PMP), License #443414
@@ -163,13 +167,15 @@ Minor in Economics
 
 • Six Sigma Green Belt Certification
 
-Professional Development
+
+**Professional Development**
 
 • Hive Global Leadership Program
 
 • Management by Strengths® Training
 
 • Center for Leadership Studies® Situational Leadership Training
+
 
 **Honors and Awards**
 
@@ -178,6 +184,7 @@ Professional Development
 • High Performance Team Award, INC Research - Acquisition Integration Team
 
 • Competent Toastmasters (CTM) Award, Toastmasters International
+
 
 **Professional Affiliations**
 
