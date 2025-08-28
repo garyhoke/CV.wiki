@@ -11,11 +11,11 @@ IT executive management position that will leverage my leadership, management an
 
 Innovative, results-oriented IT Executive with 30 years of leadership, management and technical experience. Proven expertise in leading global cross-functional teams within dynamic, fast paced organizations. Excellent interpersonal and communications skills. Specific areas of competency and accomplishment include:
 
-Strategic Planning | Team Leadership | IT Program Management
+Strategic Planning  |  Team Leadership  |  IT Program Management
 
-Enterprise Architecture | Cloud Computing | IT Service Management
+Enterprise Architecture  |  Cloud Computing  |  IT Service Management
 
-IT Vendor Management | Regulatory Compliance | Financial Management (P&L)
+IT Vendor Management  |  Regulatory Compliance  |  Financial Management (P&L)
 
 
 **Professional Experience**
