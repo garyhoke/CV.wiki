@@ -20,7 +20,7 @@ IT Vendor Management  |  Regulatory Compliance  |  Financial Management (P&L)
 
 **Professional Experience**
 
-Duke University School of Medicine, Durham, NC	2022-Present Director, Research Technology Solutions
+Duke University School of Medicine, Durham, NC	2022-2025 Director, Research Technology Solutions
 
 • Collaborate with Duke University School of Medicine leadership, researchers, and key stakeholders to understand research technology needs.
 
