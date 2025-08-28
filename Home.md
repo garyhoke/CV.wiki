@@ -1,1 +1,1 @@
-Welcome to the CV wiki!
+Welcome to Gary Hoke's CV wiki!
