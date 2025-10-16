@@ -20,7 +20,33 @@ IT Vendor Management  |  Regulatory Compliance  |  Financial Management (P&L)
 
 **Professional Experience**
 
-Duke University School of Medicine, Durham, NC	2022-2025 Director, Research Technology Solutions
+Alliance Health, Morrisville, NC  2025-Present  
+
+Deputy Chief Information Officer
+
+• Serve as a strategic and operational leader for the Alliance Health IT Department.
+
+• Formulate and refine the IT strategic plan to ensure alignment with organizational priorities and regulatory requirements.
+
+• Oversee Enterprise Data Governance efforts, including stewardship, metadata management, master data management (MDM) and policy development in alignment with regulatory and business requirements.
+
+• Lead the strategic development and operational execution of Enterprise Data Management (EDM), including Enterprise Data Warehouse (EDW), data integration platforms and data quality frameworks.
+
+• Develop and maintain forward-looking architecture strategies, including on-premises and cloud-based data solutions supporting real-time, batch and streaming analytics.
+
+• Responsible for enterprise-wide system design, technology selection, vendor contracting, budgeting, and implementation including compliance with NCQA, HIPAA, NIST 800-53 and other security and data protection standards.
+
+• Participate, plan and implement strategic direction for operating within the Behavioral Health and Intellectual/Developmental Disability (I/DD) Tailored Plan and Medicaid Direct Contracts.
+
+• Develop and manage IT project plans for new development and system implementations to ensure projects are completed timely and on budget, while satisfying the business needs.
+
+• Maintain vendor relationships with IT suppliers to keep abreast of current technology solutions, equipment, prices and terms of agreement to minimize the investment required to meet established service levels.
+
+• Evaluate hardware and software alternatives, perform cost benefit analysis and recommend solutions that maximize effectiveness and minimize costs commensurate with acceptable risk.
+
+Duke University School of Medicine, Durham, NC	2022-2025 
+
+Director, IT Program Management
 
 • Collaborate with Duke University School of Medicine leadership, researchers, and key stakeholders to understand research technology needs.
 
