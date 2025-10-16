@@ -216,13 +216,17 @@ Minor in Economics
 
 • Member, Project Management Institute (PMI), North Carolina Chapter
 
-• Member, Duke Project Management Community of Practice
+• Member, Data Administration Management Association (DAMA) International
+
+• Member, Association for Clinical and Translational Science
 
 • Member, Society of Information Management (SIM), RTP Chapter
 
 • Member, Triangle Part Eleven Electronic Records Stakeholders (PEERS)
 
 • Member, Wolfpack Investor Network (WIN)
+
+• Member, Duke Project Management Community of Practice, 2019-2025
 
 • Mentor, MetLife Digital Accelerator powered by Techstars, 2018-2019
 
